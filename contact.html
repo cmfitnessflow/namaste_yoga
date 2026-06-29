@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <title>Contact & Event Registration | Namaste Breathwork & Yoga</title>
+  <meta name="description" content="Contact Namaste Breathwork & Yoga in Santa Monica or register for the free Healing Inside and Out intro event." />
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <section class="photo-hero contact-hero">
+      <div class="container reveal">
+        <p class="eyebrow light">Contact</p>
+        <h1>We’d love to hear from you.</h1>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="intro-registration">
+      <div class="container contact-grid">
+        <form class="form-card reveal" id="registrationForm" aria-label="Free intro session registration form">
+          <p class="eyebrow">Register for Healing Inside and Out</p>
+          <h2>Reserve your free intro spot.</h2>
+          <div class="form-two">
+            <label>Full Name *<input name="name" type="text" autocomplete="name" required></label>
+            <label>Email Address *<input name="email" type="email" autocomplete="email" required></label>
+            <label>Phone Number *<input name="phone" type="tel" autocomplete="tel" required></label>
+            <label>Number of Guests *<select name="guests" required><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label>
+            <label>Experience Level *<select name="experience" required><option>New to Yoga & Breathwork</option><option>Some experience</option><option>Experienced practitioner</option></select></label>
+            <label>How did you hear about us?<select name="source"><option>Select an option</option><option>Friend</option><option>Instagram</option><option>Google</option><option>Walked by</option></select></label>
+          </div>
+          <label>Any notes or questions?<textarea name="message" rows="6"></textarea></label>
+          <button class="btn btn--primary btn--wide" type="submit">Submit Registration</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-panel reveal">
+          <p class="eyebrow">Contact Information</p>
+          <p><strong>Email</strong><br><a href="mailto:cammeyerfit@gmail.com">cammeyerfit@gmail.com</a></p>
+          <p><strong>Location</strong><br>2913 3rd Street<br>Santa Monica, CA</p>
+          <p><strong>Hours</strong><br>Monday – Friday: 7:00 AM – 9:00 PM<br>Saturday – Sunday: 8:00 AM – 6:00 PM</p>
+          <p><strong>Find Us</strong></p>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps?q=2913+3rd+Street,+Santa+Monica,+CA&output=embed" width="100%" height="360" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to 2913 3rd Street, Santa Monica, CA"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
